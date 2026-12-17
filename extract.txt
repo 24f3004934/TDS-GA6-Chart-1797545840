@@ -1,0 +1,6 @@
+import requests
+import json
+
+# Agent fetching and submitting script for the chart question
+url = 'https://ds.study.iitm.ac.in'
+print('Running extraction script...')
